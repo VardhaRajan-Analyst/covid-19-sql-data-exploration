@@ -28,8 +28,9 @@ Tables: `CovidDeaths`, `CovidVaccinations`
 - [Add 2-3 real findings from your results]
 
 ## Sample Output
-![Death rate by country](image/Death rate by country.png)
+![Death rate by country](image/Death%20rate%20by%20country.png)
 
+![Percent of population infected](image/Percent%20of%20population%20infected.png)
 ## How to Run
 1. Download the dataset from OWID and save the CSVs.
 2. Create the tables (or import the CSVs with MySQL Workbench).

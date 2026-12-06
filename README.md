@@ -28,7 +28,7 @@ Tables: `CovidDeaths`, `CovidVaccinations`
 - [Add 2-3 real findings from your results]
 
 ## Sample Output
-![Death rate by country](images/Death rate by country.png)
+![Death rate by country](image/Death rate by country.png)
 
 ## How to Run
 1. Download the dataset from OWID and save the CSVs.

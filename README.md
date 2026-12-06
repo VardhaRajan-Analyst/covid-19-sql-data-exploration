@@ -37,4 +37,4 @@ Tables: `CovidDeaths`, `CovidVaccinations`
 4. Run `covid_data_exploration.sql`.
 
 ## Author
-[Your Name] | [LinkedIn profile link]
+[Vardha Rajan] | [https://www.linkedin.com/in/rajanvardha]

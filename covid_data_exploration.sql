@@ -213,7 +213,7 @@ ALTER TABLE covidvaccinations
     MODIFY COLUMN total_vaccinations DOUBLE,
     MODIFY COLUMN new_vaccinations DOUBLE;
 
-SELECT location, MAX(total_vaccinations) AS total_vaccinations, SUM(new_vaccinations) AS vaccinations_sum_check
+SELECT location, MAX(total_vaccinations) AS people_vaccinated, SUM(new_vaccinations) AS vaccinations_sum_check
 FROM covidvaccinations
 WHERE continent IS NOT NULL
 GROUP BY location
